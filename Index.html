@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULIR PENDAFTARAN PONPES ROUDLOTUL JINAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FORMULIR PENDAFTARAN PONPES ROUDLOTUL JINAN</h1>
+        <p>Silakan isi formulir di bawah ini untuk mendaftarkan diri Anda.</p>
+
+        <form action="proses_pendaftaran.php" method="POST">
+            <fieldset>
+                <legend>DATA SANTRI</legend>
+                <label for="nama_santri">Nama Santri:</label>
+                <input type="text" id="nama_santri" name="nama_santri" required>
+
+                <label for="No_KK">No KK:</label>
+                <input type="text" id="No_KK" name="No_KK" required>
+
+                <label for="NIK">NIK:</label>
+                <input type="text" id="NIK" name="NIK" required>
+
+                <label for="tempat/tanggal lahir">Tempat/Tanggal Lahir:</label>
+                <input type="text" id="tempat tanggal lahir" name="tempat tanggal lahir" required>
+
+                <label for="Alamat">Alamat:</label>
+                <input type="text" id="Alamat" name="Alamat" required>
+            </fieldset>
+            
+            <fieldset>
+                <legend>DATA ORANG TUA</legend>
+                <!-- Anggota 2 -->
+                <label for="nama_ayah">Nama Ayah:</label>
+                <input type="text" id="nama_ayah" name="nama_Ayah" required>
+                <label for="tempat_tanggal_lahir">Tempat/Tanggal Lahir:</label>
+                <input type="text" id="tempat_tanggal_lahir" name="tampat_tanggal_lahir" required>
+                <label for="alamat">Alamat:</label>
+                <input type="text" id="alamat" name="alamat" required>
+                <label for="perkerjaan">Perkerjaan:</label>
+                <input type="text" id="perkerjaan" name="perkerjaan" required>
+                <label for="No_hp_ayah">No. Hp Ayah:</label>
+                <input type="text" id="no-hp-ayah" name="no-hp-ayah" required>
+                <label for="nama_ibu">Nama Ibu:</label>
+                <input type="text" id="nama_ibu" name="nama_ibu" required>
+                <label for="tempat_tanggal_lahir">Tempat/Tanggal Lahir:</label>
+                <input type="text" id="tempat_tanggal_lahir" name="tampat_tanggal_lahir" required>
+                <label for="alamat">Alamat:</label>
+                <input type="text" id="alamat" name="alamat" required>
+                <label for="perkerjaan">Perkerjaan:</label>
+                <input type="text" id="perkerjaan" name="perkerjaan" required>
+                <label for="No_hp_ibu">No. Hp Ibu:</label>
+                <input type="text" id="no-hp-ibu" name="no-hp-ibu" required>
+            </fieldset>
+
+            <button type="submit" name="submit">Daftar Sekarang</button>
+        </form>
+    </div>    
+</body>
+</html>
